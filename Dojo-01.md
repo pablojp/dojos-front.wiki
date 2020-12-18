@@ -24,6 +24,8 @@ El listado no posee paginado alguno.
 
 ## Wireframes
 
+![image](https://user-images.githubusercontent.com/1110934/102580950-5b15ba00-40de-11eb-8fc1-0d17c867437e.png)
+![image](https://user-images.githubusercontent.com/1110934/102580986-6cf75d00-40de-11eb-81df-d30147a33467.png)
 
 
 
