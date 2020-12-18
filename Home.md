@@ -2,4 +2,4 @@
 
 Listado de ejercicios 
 
-* Dojo 01
+* [Dojo 01](https://github.com/pablojp/dojos-front/wiki/Dojo-01)
